@@ -1,0 +1,8 @@
+- Modding Quake 2: Compiling the Source - https://www.youtube.com/watch?v=C54EYwsBAyw
+- Quake 3 Source Code Review: Architecture (Part 1 of 5) >> https://fabiensanglard.net/quake3/
+- Quake-III-Arena - https://github.com/id-Software/Quake-III-Arena
+- IoQ3 https://github.com/ioquake/ioq3
+- How to run Quake 3 from source in Visual Studio - https://www.tumblr.com/turgidcolors/636806103345364992/how-to-run-quake-3-from-source-in-visual-studio
+- Quake III Arena Game Structures - https://figshare.swinburne.edu.au/articles/report/Quake_III_Arena_game_structures/26254658?file=47591027
+- https://ioquake3.org/quake3/quake-3-is-discounted-for-autumn/ - https://ioquake3.org/quake3/quake-3-is-discounted-for-autumn/
+- 
